@@ -1,0 +1,186 @@
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iqra Collection | Luxury Earrings Boutique</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Shiny Background Glows -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Premium Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand-logo" onclick="switchTab('home')">
+        <span class="logo-diamond">✦</span>
+        <div>
+          <h1>IQRA COLLECTION</h1>
+          <p class="tagline">FINE ARTISAN JEWELRY</p>
+        </div>
+      </div>
+
+      <nav class="tab-buttons" role="tablist">
+        <button class="tab-btn active" data-tab="home" onclick="switchTab('home')">Home</button>
+        <button class="tab-btn" data-tab="silver" onclick="switchTab('silver')">Silver Earrings</button>
+        <button class="tab-btn" data-tab="golden" onclick="switchTab('golden')">Golden Earrings</button>
+        <button class="tab-btn" data-tab="multicolor" onclick="switchTab('multicolor')">Multicolor Earrings</button>
+      </nav>
+
+      <div class="cart-badge" id="cart-counter">
+        <span>Bag</span>
+        <strong id="bag-count">0</strong>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-wrapper">
+
+    <!-- HOME TAB -->
+    <section id="tab-home" class="tab-content active">
+      <div class="hero-section">
+        <div class="hero-text animate-fade-up">
+          <span class="luxury-pill">✦ SIGNATURE NOIR EDITION</span>
+          <h2>Timeless Elegance Crafted in <span class="gold-shimmer">Pure Radiance</span></h2>
+          <p>
+            Discover Iqra Collection’s exclusive showcase of handcrafted silver, heirloom gold, 
+            and vibrant multicolor statement earrings designed to illuminate every occasion.
+          </p>
+          <div class="hero-actions">
+            <button class="btn-primary" onclick="switchTab('golden')">Explore Golden</button>
+            <button class="btn-secondary" onclick="switchTab('silver')">View Silver</button>
+            <button class="btn-secondary" onclick="switchTab('multicolor')">Multicolor</button>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>44+</strong>
+              <span>Exclusive Designs</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Handcrafted Finish</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Luxury Concierge</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-stage animate-float">
+          <div class="shiny-frame">
+            <div class="shine-sweep"></div>
+            <img src="hero-black.jpg" alt="Noir Crystal Teardrop Statement Earrings" />
+            <div class="hero-price-tag">
+              <span class="tag-label">Signature Piece</span>
+              <span class="tag-title">Noir Crystal Teardrop</span>
+              <span class="tag-price">$85.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Categories Preview on Home -->
+      <div class="category-showcase">
+        <h3 class="section-heading">Curated Collections</h3>
+        <div class="category-cards">
+          <div class="cat-card" onclick="switchTab('silver')">
+            <div class="cat-shine"></div>
+            <span class="cat-icon">◈</span>
+            <h4>Silver Earrings</h4>
+            <p>16 Sterling & Crystal Designs</p>
+            <span class="cat-link">Browse Silver →</span>
+          </div>
+          <div class="cat-card" onclick="switchTab('golden')">
+            <div class="cat-shine"></div>
+            <span class="cat-icon">❖</span>
+            <h4>Golden Earrings</h4>
+            <p>15 Royal Jhumkas & Drops</p>
+            <span class="cat-link">Browse Golden →</span>
+          </div>
+          <div class="cat-card" onclick="switchTab('multicolor')">
+            <div class="cat-shine"></div>
+            <span class="cat-icon">✦</span>
+            <h4>Multicolor Earrings</h4>
+            <p>13 Meenakari & Gemstone Pieces</p>
+            <span class="cat-link">Browse Multicolor →</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SILVER EARRINGS TAB -->
+    <section id="tab-silver" class="tab-content">
+      <div class="collection-header">
+        <span class="luxury-pill">STERLING & CRYSTAL SERIES</span>
+        <h2>Silver Earrings Collection</h2>
+        <p>Lustrous silver tones, dazzling cubic zirconia, and intricate oxidized artistry.</p>
+      </div>
+      <div class="product-grid" id="grid-silver"></div>
+    </section>
+
+    <!-- GOLDEN EARRINGS TAB -->
+    <section id="tab-golden" class="tab-content">
+      <div class="collection-header">
+        <span class="luxury-pill">ROYAL HERITAGE SERIES</span>
+        <h2>Golden Earrings Collection</h2>
+        <p>Traditional bell jhumkas, pearl sahara chains, and delicate gold-plated silhouettes.</p>
+      </div>
+      <div class="product-grid" id="grid-golden"></div>
+    </section>
+
+    <!-- MULTICOLOR EARRINGS TAB -->
+    <section id="tab-multicolor" class="tab-content">
+      <div class="collection-header">
+        <span class="luxury-pill">FESTIVE PRISM SERIES</span>
+        <h2>Multicolor Earrings Collection</h2>
+        <p>Vibrant gemstones, hand-painted meenakari enamel, and kundan chandbalis.</p>
+      </div>
+      <div class="product-grid" id="grid-multicolor"></div>
+    </section>
+
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal-overlay" id="product-modal" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal(event)">✕</button>
+      <div class="modal-img-wrap">
+        <img id="modal-img" src="" alt="Earring Preview" />
+      </div>
+      <div class="modal-details">
+        <span class="luxury-pill" id="modal-cat">CATEGORY</span>
+        <h3 id="modal-title">Product Name</h3>
+        <p class="modal-price" id="modal-price">$0.00</p>
+        <p class="modal-desc">
+          Exquisitely crafted for Iqra Collection. Features high-luster finish, skin-friendly hypoallergenic posts, and signature luxury packaging.
+        </p>
+        <button class="btn-primary full-width" id="modal-add-btn">Add to Luxury Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Added to your Iqra Collection bag ✦</div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <h3>✦ IQRA COLLECTION ✦</h3>
+      <p>Luxury Handcrafted Earrings • Jet-Black Couture Edition</p>
+      <p class="copyright">© 2026 Iqra Collection. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
